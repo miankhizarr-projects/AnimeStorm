@@ -1,0 +1,5 @@
+{
+  "name": "AnimeStorm-4 iframe wala player(showcase)",
+  "description": "A modern, responsive web application for streaming your favorite anime. Features a dynamic homepage with hero slider, categorized carousels, detailed anime information pages, and an integrated video player with server selection.",
+  "requestFramePermissions": []
+}
